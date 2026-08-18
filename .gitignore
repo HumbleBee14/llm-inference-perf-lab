@@ -1,0 +1,23 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# env
+.env
+
+# model weights / datasets — never committed
+models/
+*.safetensors
+*.gguf
+
+# large raw traces get committed selectively, not by default
+profiles/*.nsys-rep
+profiles/*.ncu-rep
+!profiles/keep/
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/
